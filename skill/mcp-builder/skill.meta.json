@@ -1,7 +1,7 @@
 {
   "name": "mcp-builder",
   "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
-  "head": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "updatedAt": "2026-12-01T18:59:33Z",
-  "checkedAt": "2026-12-01T18:59:33Z"
+  "head": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "updatedAt": "2026-12-03T00:11:29Z",
+  "checkedAt": "2026-12-03T00:11:29Z"
 }

@@ -1,7 +1,7 @@
 {
   "name": "web-artifacts-builder",
   "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
-  "head": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "updatedAt": "2026-12-01T18:59:33Z",
-  "checkedAt": "2026-12-01T18:59:33Z"
+  "head": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "updatedAt": "2026-12-03T00:11:29Z",
+  "checkedAt": "2026-12-03T00:11:29Z"
 }

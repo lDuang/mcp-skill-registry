@@ -1,7 +1,7 @@
 {
   "name": "internal-comms",
   "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
-  "head": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-  "updatedAt": "2026-12-01T18:59:33Z",
-  "checkedAt": "2026-12-01T18:59:33Z"
+  "head": "6e83444ffacecd38b93d1be8381967de84a427f6",
+  "updatedAt": "2026-12-03T00:11:29Z",
+  "checkedAt": "2026-12-03T00:11:29Z"
 }
