@@ -1,7 +1,7 @@
 {
   "name": "theme-factory",
   "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-  "head": "6e83444ffacecd38b93d1be8381967de84a427f6",
-  "updatedAt": "2026-12-04T03:00:25Z",
-  "checkedAt": "2026-12-04T03:00:25Z"
+  "head": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "updatedAt": "2026-12-05T10:27:24Z",
+  "checkedAt": "2026-12-05T10:27:24Z"
 }
