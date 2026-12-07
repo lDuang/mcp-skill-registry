@@ -1,8 +1,8 @@
 {
   "name": "remotion-upgrade",
   "description": "Upgrade Remotion, and related packages",
-  "version": "4.0.548",
-  "head": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-  "updatedAt": "2026-12-06T10:09:00Z",
-  "checkedAt": "2026-12-06T10:09:00Z"
+  "version": "4.0.549",
+  "head": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+  "updatedAt": "2026-12-07T11:16:34Z",
+  "checkedAt": "2026-12-07T11:16:34Z"
 }
