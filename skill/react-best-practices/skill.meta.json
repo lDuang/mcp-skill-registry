@@ -3,6 +3,6 @@
   "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle optimization, or performance improvements.",
   "version": "1.0.0",
   "head": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-  "updatedAt": "2026-12-11T17:54:58Z",
-  "checkedAt": "2026-12-11T17:54:58Z"
+  "updatedAt": "2026-12-12T16:45:07Z",
+  "checkedAt": "2026-12-12T16:45:07Z"
 }

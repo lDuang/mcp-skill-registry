@@ -3,6 +3,6 @@
   "description": "Deploy and manage projects on Vercel using token-based authentication. Use when working with Vercel CLI using access tokens rather than interactive login — e.g. \"deploy to vercel\", \"set up vercel\", \"add environment variables to vercel\".",
   "version": "1.0.0",
   "head": "18e8440f8e9eebe072fe1617bf19af957e942a97",
-  "updatedAt": "2026-12-11T17:54:58Z",
-  "checkedAt": "2026-12-11T17:54:58Z"
+  "updatedAt": "2026-12-12T16:45:07Z",
+  "checkedAt": "2026-12-12T16:45:07Z"
 }
