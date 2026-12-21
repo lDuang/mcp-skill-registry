@@ -2,6 +2,6 @@
   "name": "swift-concurrency",
   "description": "Diagnose Swift Concurrency issues, refactor callback-based code to async/await, and guide Swift 6 migration when working with tasks, actors, @MainActor, Sendable, data races, thread safety, or concurrency-related compiler and linter warnings.",
   "head": "73194a07a3f1ae43bcd0a2c985a9c49c0a8d371f",
-  "updatedAt": "2026-12-20T07:50:22Z",
-  "checkedAt": "2026-12-20T07:50:22Z"
+  "updatedAt": "2026-12-21T08:40:55Z",
+  "checkedAt": "2026-12-21T08:40:55Z"
 }
