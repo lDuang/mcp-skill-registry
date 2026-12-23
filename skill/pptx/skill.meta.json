@@ -1,7 +1,7 @@
 {
   "name": "pptx",
   "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email or summary); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user mentions \\\"deck,\\\" \\\"slides,\\\" \\\"presentation,\\\" or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. If a .pptx or .potx file needs to be opened, created, or touched, use this skill.",
-  "head": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-  "updatedAt": "2026-12-22T08:40:53Z",
-  "checkedAt": "2026-12-22T08:40:53Z"
+  "head": "719bc4d770751e89b8937629f83a2f87bcdef070",
+  "updatedAt": "2026-12-23T08:36:01Z",
+  "checkedAt": "2026-12-23T08:36:01Z"
 }
