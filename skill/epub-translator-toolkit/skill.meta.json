@@ -2,6 +2,6 @@
   "name": "epub-translator-toolkit",
   "description": "AI-assisted EPUB book translation. Extracts text while preserving code blocks, supports progressive batch translation via JSON workflow, and rebuilds translated EPUBs. Language-agnostic — works with any source/target language pair. Use when translating EPUB books or batch-processing book translations with AI assistance.",
   "head": "f1396ccb404deabd6c25940bfc64ebe46d7adc57",
-  "updatedAt": "2027-01-01T09:33:32Z",
-  "checkedAt": "2027-01-01T09:33:32Z"
+  "updatedAt": "2027-01-02T08:57:25Z",
+  "checkedAt": "2027-01-02T08:57:25Z"
 }
